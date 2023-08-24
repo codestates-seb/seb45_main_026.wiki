@@ -29,7 +29,7 @@ const handleLogin = () => {
 - 타인이 알아볼 수 있도록 코드를 정리합니다. (항상 가독성을 생각합니다.)
 - 직관적으로 이해하기 어려운 코드라고 판단되면 주석을 작성합니다.
 ```
-const memberData = useSelector(state => state.member.memberInfo)
+const memberData = useSelector(state => state.member.memberInfo) // 유저의 페이지 정보를 가지고 있음.
 ```
 
 <br>
