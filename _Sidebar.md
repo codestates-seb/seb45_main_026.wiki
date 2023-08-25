@@ -2,7 +2,7 @@
 
 ## :pushpin: Rules
 - [팀 규칙](https://github.com/codestates-seb/seb45_main_026/wiki/%ED%8C%80-%EA%B7%9C%EC%B9%99)
-- [깃 브랜치 컨벤션](https://github.com/codestates-seb/seb45_main_026/wiki/Git-Convention)
+- [깃 컨벤션](https://github.com/codestates-seb/seb45_main_026/wiki/Git-Convention)
 - [커밋 메시지 컨벤션](https://github.com/codestates-seb/seb45_main_026/wiki/Commit-Convention)
 - [[FE] 코딩 컨벤션](https://github.com/codestates-seb/seb45_main_026/wiki/%5BFE%5D-%EC%BD%94%EB%94%A9-%EC%BB%A8%EB%B2%A4%EC%85%98)
 - [[BE] 코딩 컨벤션](https://github.com/codestates-seb/seb45_main_026/wiki/%5BBE%5D-%EC%BD%94%EB%94%A9-%EC%BB%A8%EB%B2%A4%EC%85%98)
