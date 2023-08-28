@@ -19,6 +19,12 @@
 <br>
 
 ## Git Issues Convention
+제목
+```
+[FE] `자신이 하고자 하는 기능`
+[BE] `자신이 하고자 하는 부분`
+```
+내용
 ```
 만들고자 하는 기능이 무엇인가요?
 ex) Todo 생성 기능
@@ -32,6 +38,11 @@ ex) Todo 생성 기능
 ex) 3h
 ```
 ## Git PullRequest Convention
+제목
+```
+[FE] `자신이 수행한 기능`
+[BE] `자신이 수행한 부분`
+```
 ```
 구현한 기능이 무엇인가요?
 ex) Todo 생성 기능
