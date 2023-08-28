@@ -21,7 +21,7 @@ const handleLogin = () => {
 | interface / type 별칭 / styled component | `파스칼 케이스` | PascalCase |
 | 폴더 / 함수명 / 변수명 및 그 외 | `카멜 케이스` | camelCase |
 | 환경 변수명 (.env) | `스네이크 케이스` | SNAKE_CASE |
-| reducer | 변수명 앞에 'set' 붙이기 | camelCase |
+| reducer | 변수명 앞에 'set' 붙이기 | setReducer |
 
 <br>
 
