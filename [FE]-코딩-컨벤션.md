@@ -37,11 +37,13 @@ const memberData = useSelector(state => state.member.memberInfo) // 유저의 �
 
 ## 4. 컴포넌트 구성
 ```
-export default function Main () {
+const Main = () => {
   return (
     <div>이러한 형태의 컴포넌트로 작성하기!</div>
-  )
-}
+  );
+};
+
+export default Main;
 ```
 
 <br>
